@@ -26,7 +26,7 @@ layout: single  # 单栏布局
 |2023| [统考](../USTC/2023MAA1mid.pdf) | 暂缺 | 任广斌、罗罗 |
 |2024| [统考](../USTC/2024MAA1mid.pdf) | [统考](../USTC/2024MAA1final.pdf) | 任广斌、罗罗 |
 |2025| [统考](../USTC/2025MAA1mid.pdf) | [统考](../USTC/2025MAA1final.pdf) | 任广斌、罗罗 |
-|2026| - | - | 任广斌、罗罗 |
+|2026| [统考](../USTC/2026MAA1mid.pdf) | - | 任广斌、罗罗 |
 
 ## 数学分析A2
 
@@ -82,7 +82,7 @@ layout: single  # 单栏布局
 |2023| [期中](../USTC/2023MAB1mid.pdf) | [期末](../USTC/2023MAB1final.pdf) | 
 |2024| [期中](../USTC/2024MAB1mid.pdf) | [期末](../USTC/2024MAB1final.pdf) | 
 |2025| [期中](../USTC/2025MAB1mid.pdf) | [期末](../USTC/2025MAB1final.pdf) | 
-|2026| - | - | 
+|2026| [期中](../USTC/2026MAB1mid.pdf) | - | 
 
 
 ## 数学分析B2
@@ -173,6 +173,7 @@ layout: single  # 单栏布局
 |2025春| [期中](../USTC/2025SLAB1mid.pdf) | - | 
 |2025秋| [期中](../USTC/2025FLAB1mid.pdf) | [期末](../USTC/2025FLAB1final.pdf) | 
 |2026春| [期中](../USTC/2026SLAB1mid.pdf) | [期末](../USTC/2026SLAB1final.pdf) | 
+|2026秋| [期中](../USTC/2026FLAB1mid.pdf) | - | 
 
 ## 线性代数B2
 
