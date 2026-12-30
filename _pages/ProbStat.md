@@ -25,7 +25,7 @@ layout: single  # 单栏布局
 |2023| 暂缺 | 刘党政（H）、张娜 | [期中](../USTC/2023Fprobmid.pdf)、[期末](../USTC/2023Fprobfinal.pdf) | 刘党政 |
 |2024| [进阶](../USTC/2024SprobHfinal.pdf) | 刘党政（H）、尚世界 | [期中](../USTC/2024Fprobmid.pdf)、[期末](../USTC/2024Fprobfinal.pdf) | 刘党政 |
 |2025| [刘党政期中](../USTC/2025Sprobmid.pdf) 、[期末](../USTC/2025Sprobfinal.pdf)| 刘党政（H）、尚世界 | [期中](../USTC/2025Fprobmid.pdf) | 刘党政 |
-|2026| [刘党政期中](../USTC/2026SprobmidA.pdf)、[尚世界期中](../USTC/2026SprobmidB.pdf)、[期末](../USTC/2026Sprobfinal.pdf)| 刘党政（H）、尚世界 | [期中](../USTC/2026Fprobmid.pdf) | 刘党政 |
+|2026| [刘党政期中](../USTC/2026SprobmidA.pdf)、[尚世界期中](../USTC/2026SprobmidB.pdf)、[期末](../USTC/2026Sprobfinal.pdf)| 刘党政（H）、尚世界 | [期中](../USTC/2026Fprobmid.pdf)、[期末](../USTC/2026Fprobfinal.pdf) | 刘党政 |
 
 ## 概率论（管院统计系）
 
@@ -105,6 +105,8 @@ layout: single  # 单栏布局
 |2023| 暂缺 | 暂缺 | 杨赛赛、胡太忠（统） |
 |2024| [杨赛赛](../USTC/2024advprobmid.pdf) | [杨赛赛](../USTC/2024advprobfinal.pdf) | 杨赛赛、胡太忠（统） |
 |2025| [杨赛赛](../USTC/2025advprobmid.pdf) | [杨赛赛](../USTC/2025advprobfinal.pdf) | 杨赛赛、胡太忠（统） |
+|2025| [杨赛赛](../USTC/2026advprobmid.pdf)、[胡太忠](../USTC/2026advprobSmid.pdf) | [杨赛赛](../USTC/2026advprobfinal.pdf) | 杨赛赛、胡太忠（统） |
+
 
 ## 随机过程（本研贯通，数院）
 
