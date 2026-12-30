@@ -203,7 +203,7 @@ layout: single  # 单栏布局
 
 ## 复变函数A、B
 
-本课程为非数学专业的复变函数课程。往年题合集：[复变函数合集](../USTC/complexexams.pdf)
+本课程为非数学专业的复变函数课程。往年题合集：[复变函数合集](../USTC/complexexams.pdf)、[2026复变B](../USTC/2026complexBfinal.pdf)
 
 
 ## 数理方程A、B
