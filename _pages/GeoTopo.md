@@ -53,7 +53,7 @@ layout: single  # 单栏布局
 |2023| [李思敏](../USTC/2023complexmid.pdf) | [普班统考](../USTC/2023complexfinal.pdf) | 李思敏、杨迪、李皓昭（H） |
 |2024| [普班统考](../USTC/2024complexmid.pdf)、[王兵](../USTC/2024complexHmid.pdf) | [普班统考](../USTC/2024complexfinal.pdf)、[王兵](../USTC/2024complexHfinal.pdf) | 李思敏、刘聪文、王兵（H） |
 |2025| [普班统考](../USTC/2025complexmid.pdf)、[王兵](../USTC/2025complexHmid.pdf) | [普班统考](../USTC/2025complexfinal.pdf)、[王兵](../USTC/2025complexHfinal.pdf) | 李思敏、杨迪、王兵（H） |
-|2026| [宋百林](../USTC/2026complexmidA.pdf)、[韦勇](../USTC/2026complexmidB.pdf)、[王兵](../USTC/2026complexHmid.pdf) | [宋百林](../USTC/2026complexfinalA.pdf)、[王兵](../USTC/2026complexHfinal.pdf) | 韦勇、宋百林、王兵（H） |
+|2026| [宋百林](../USTC/2026complexmidA.pdf)、[韦勇](../USTC/2026complexmidB.pdf)、[王兵](../USTC/2026complexHmid.pdf) | [宋百林](../USTC/2026complexfinalA.pdf)、[韦勇](../USTC/2026complexfinalB.pdf)、[王兵](../USTC/2026complexHfinal.pdf) | 韦勇、宋百林、王兵（H） |
 
 ## 拓扑学
 
@@ -72,7 +72,7 @@ layout: single  # 单栏布局
 |2023秋| [陈杲](../USTC/2023topoHmid.pdf) | [陈杲](../USTC/2023topoHfinal.pdf) | 宋百林、陈杲（H） |
 |2024秋| [王作勤](../USTC/2024topoHmid.pdf) | [王作勤](../USTC/2024topoHfinal.pdf) | 宋百林、王作勤（H） |
 |2025秋| [宋百林](../USTC/2025topomid.pdf)、[陈杲](../USTC/2025topoHmid.pdf) | [陈杲](../USTC/2025topoHfinal.pdf) | 宋百林、陈杲（H） |
-|2026秋| - | - | 宋百林、陈杲（H） |
+|2026秋| [陈杲](../USTC/2026topoHmid.pdf) | - | 宋百林、陈杲（H） |
 
 ## 代数拓扑
 
@@ -86,6 +86,7 @@ layout: single  # 单栏布局
 |2023秋| 暂缺 | 俞建青 |
 |2024| 暂缺 | 俞建青 |
 |2025| 暂缺 | 刘永强 |
+|2026| 暂缺 | 刘永强 |
 
 ## 微分流形
 
@@ -158,6 +159,7 @@ layout: single  # 单栏布局
 |2023| 暂缺 | 王谢平 |
 |2024| 无 | 无 |
 |2025| 无 | 无 |
+|2026| - | 夏铭辰 |
 
 ## 几何分析
 
@@ -168,3 +170,4 @@ layout: single  # 单栏布局
 |2020秋| [期中](../USTC/2020GAmid.pdf)、[期末](../USTC/2020GAfinal.pdf) | 李嘉禹 |
 |2022秋| 暂缺 | 高强 |
 |2025春| 暂缺 | 李嘉禹 |
+|2026春| 暂缺 | 李宇 |
